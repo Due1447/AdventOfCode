@@ -1,6 +1,5 @@
 module Day1Part2
 
-open System
 open System.IO
 
 let run() =
