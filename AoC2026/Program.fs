@@ -3,4 +3,6 @@
 // Day2Part1.run()
 // Day2Part2.run()
 //  Day3Part1.run()
-Day3Part2.run()
+// Day3Part2.run()
+// Day4Part1.run()
+Day4Part2.run()
